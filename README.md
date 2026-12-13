@@ -87,14 +87,14 @@ Global_Climateflation_IMFER_AE/
 
 3. Run the script. It loops over the three model configurations (`global`, `panel`, `spillover`), sourcing the corresponding routine in `subroutines/` and then its plotting script, and writes figures and IRF tables into the matching `Results/` subfolder.
 
-Approximate runtime: `20 minutes`.
+Approximate runtime: `8 minutes`.
 
 ### 2. MATLAB pipeline — Figures 6 and 8
 
 1. Open `main_Matlab.m` in the MATLAB editor (paths are derived from the open file, so run it from the editor rather than via `run` from another folder).
 2. Run the script. It loads `data/data_macro_wide_spillover_extensions.xlsx`, loops over the two commodity groups (`_agri`, `_food`), and calls the sign and stratification routines, writing output into `Results/Figure6/` and `Results/Figure8/`.
 
-Approximate runtime: `5 minutes`.
+Approximate runtime: `2 minutes`.
 
 ---
 

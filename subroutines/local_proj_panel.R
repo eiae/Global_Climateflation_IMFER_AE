@@ -98,12 +98,6 @@ excels <- list()
 charts <- list()
 results <- list()
 
-## plot model variables before transformation
-plot_var <- c(endog_key, exog_key, contemp_key, shock_key, instr_key) 
-cc_example <- "USA"
-
-plot_variables(panel_wide, plot_var, cc_example, "blue", "data", variant, folder)
-
 # transform variables
 panel_model <- panel_wide %>%
   group_by(country) %>%
@@ -111,9 +105,6 @@ panel_model <- panel_wide %>%
   across(all_of(endog_key), ~ 100 * log(.)),
   ) %>%
   ungroup()
-
-# plot model variables after transformation
-plot_variables(panel_model, plot_var, cc_example, "black", "model", variant, folder)
 
 # define start and end of sample based on panel model
 start <- panel_model %>% summarize(first_date = min(date, na.rm = TRUE)) %>% pull(first_date)
