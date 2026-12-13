@@ -1,0 +1,250 @@
+﻿Country,ISO2,ISO3,Region,CentralBank,CentralBankContinent
+Afghanistan,AF,AFG,EMDE,Other,Other
+Albania,AL,ALB,EMDE,EMDECB,EUROPE
+Algeria,DZ,DZA,EMDE,Other,Other
+American Samoa,AS,ASM,Other,Other,Other
+Andorra,AD,AND,ADVE,Other,Other
+Angola,AO,AGO,EMDE,Other,Other
+Anguilla,AI,AIA,Other,Other,Other
+Antarctica,AQ,ATA,Other,Other,Other
+Antigua and Barbuda,AG,ATG,EMDE,Other,Other
+Argentina,AR,ARG,EMDE,EMDECB,SOUTHAMERICA
+Armenia,AM,ARM,EMDE,EMDECB,ASIA
+Aruba,AW,ABW,EMDE,Other,Other
+Australia,AU,AUS,ADVE,ADVECB,OCEANIA
+Austria,AT,AUT,ADVE,ADVECB,EUROPE
+Azerbaijan,AZ,AZE,EMDE,EMDECB,ASIA
+Bahamas (the),BS,BHS,EMDE,Other,Other
+Bahrain,BH,BHR,EMDE,Other,Other
+Bangladesh,BD,BGD,EMDE,EMDECB,ASIA
+Barbados,BB,BRB,EMDE,Other,Other
+Belarus,BY,BLR,EMDE,EMDECB,EUROPE
+Belgium,BE,BEL,ADVE,ADVECB,EUROPE
+Belize,BZ,BLZ,EMDE,Other,Other
+Benin,BJ,BEN,EMDE,Other,Other
+Bermuda,BM,BMU,Other,Other,Other
+Bhutan,BT,BTN,EMDE,Other,Other
+Bolivia (Plurinational State of),BO,BOL,EMDE,EMDECB,SOUTHAMERICA
+"Bonaire, Sint Eustatius and Saba",BQ,BES,Other,Other,Other
+Bosnia and Herzegovina,BA,BIH,EMDE,Other,Other
+Botswana,BW,BWA,EMDE,EMDECB,AFRICA
+Bouvet Island,BV,BVT,Other,Other,Other
+Brazil,BR,BRA,EMDE,EMDECB,SOUTHAMERICA
+British Indian Ocean Territory (the),IO,IOT,Other,Other,Other
+Brunei Darussalam,BN,BRN,EMDE,Other,Other
+Bulgaria,BG,BGR,EMDE,Other,Other
+Burkina Faso,BF,BFA,EMDE,Other,Other
+Burundi,BI,BDI,EMDE,Other,Other
+Cabo Verde,CV,CPV,EMDE,Other,Other
+Cambodia,KH,KHM,EMDE,Other,Other
+Cameroon,CM,CMR,EMDE,Other,Other
+Canada,CA,CAN,ADVE,ADVECB,NORTHAMERICA
+Cayman Islands (the),KY,CYM,Other,Other,Other
+Central African Republic (the),CF,CAF,EMDE,Other,Other
+Chad,TD,TCD,EMDE,Other,Other
+Chile,CL,CHL,EMDE,EMDECB,SOUTHAMERICA
+China,CN,CHN,EMDE,EMDECB,ASIA
+Christmas Island,CX,CXR,Other,Other,Other
+Cocos (Keeling) Islands (the),CC,CCK,Other,Other,Other
+Colombia,CO,COL,EMDE,EMDECB,SOUTHAMERICA
+Comoros (the),KM,COM,EMDE,Other,Other
+Congo (the Democratic Republic of the),CD,COD,EMDE,EMDECB,AFRICA
+Congo (the),CG,COG,EMDE,Other,Other
+Cook Islands (the),CK,COK,Other,Other,Other
+Costa Rica,CR,CRI,EMDE,EMDECB,NORTHAMERICA
+Croatia,HR,HRV,ADVE,ADVECB,EUROPE
+Cuba,CU,CUB,Other,Other,Other
+Curaçao,CW,CUW,Other,Other,Other
+Cyprus,CY,CYP,ADVE,ADVECB,EUROPE
+Czechia,CZ,CZE,ADVE,ADVECB,EUROPE
+Côte d'Ivoire,CI,CIV,EMDE,Other,Other
+Denmark,DK,DNK,ADVE,ADVECB,EUROPE
+Djibouti,DJ,DJI,EMDE,Other,Other
+Dominica,DM,DMA,EMDE,Other,Other
+Dominican Republic (the),DO,DOM,EMDE,EMDECB,NORTHAMERICA
+Ecuador,EC,ECU,EMDE,Other,Other
+Egypt,EG,EGY,EMDE,EMDECB,AFRICA
+El Salvador,SV,SLV,EMDE,Other,Other
+Equatorial Guinea,GQ,GNQ,EMDE,Other,Other
+Eritrea,ER,ERI,EMDE,Other,Other
+Estonia,EE,EST,ADVE,ADVECB,EUROPE
+Eswatini,SZ,SWZ,EMDE,EMDECB,AFRICA
+Ethiopia,ET,ETH,EMDE,Other,Other
+Falkland Islands (the) [Malvinas],FK,FLK,Other,Other,Other
+Faroe Islands (the),FO,FRO,Other,Other,Other
+Fiji,FJ,FJI,EMDE,Other,Other
+Finland,FI,FIN,ADVE,ADVECB,EUROPE
+France,FR,FRA,ADVE,ADVECB,EUROPE
+French Guiana,GF,GUF,Other,Other,Other
+French Polynesia,PF,PYF,Other,Other,Other
+French Southern Territories (the),TF,ATF,Other,Other,Other
+Gabon,GA,GAB,EMDE,Other,Other
+Gambia (the),GM,GMB,EMDE,EMDECB,AFRICA
+Georgia,GE,GEO,EMDE,EMDECB,EUROPE
+Germany,DE,DEU,ADVE,ADVECB,EUROPE
+Ghana,GH,GHA,EMDE,EMDECB,AFRICA
+Gibraltar,GI,GIB,Other,Other,Other
+Greece,GR,GRC,ADVE,ADVECB,EUROPE
+Greenland,GL,GRL,Other,Other,Other
+Grenada,GD,GRD,EMDE,Other,Other
+Guadeloupe,GP,GLP,Other,Other,Other
+Guam,GU,GUM,Other,Other,Other
+Guatemala,GT,GTM,EMDE,EMDECB,NORTHAMERICA
+Guernsey,GG,GGY,Other,Other,Other
+Guinea,GN,GIN,EMDE,Other,Other
+Guinea-Bissau,GW,GNB,EMDE,Other,Other
+Guyana,GY,GUY,EMDE,Other,Other
+Haiti,HT,HTI,EMDE,Other,Other
+Heard Island and McDonald Islands,HM,HMD,Other,Other,Other
+Holy See (the),VA,VAT,Other,Other,Other
+Honduras,HN,HND,EMDE,EMDECB,NORTHAMERICA
+Hong Kong,HK,HKG,ADVE,Other,Other
+Hungary,HU,HUN,EMDE,EMDECB,EUROPE
+Iceland,IS,ISL,ADVE,ADVECB,EUROPE
+India,IN,IND,EMDE,EMDECB,ASIA
+Indonesia,ID,IDN,EMDE,EMDECB,ASIA
+Iran (Islamic Republic of),IR,IRN,EMDE,Other,Other
+Iraq,IQ,IRQ,EMDE,Other,Other
+Ireland,IE,IRL,ADVE,ADVECB,EUROPE
+Isle of Man,IM,IMN,Other,Other,Other
+Israel,IL,ISR,ADVE,ADVECB,ASIA
+Italy,IT,ITA,ADVE,ADVECB,EUROPE
+Jamaica,JM,JAM,EMDE,EMDECB,NORTHAMERICA
+Japan,JP,JPN,ADVE,ADVECB,ASIA
+Jersey,JE,JEY,Other,Other,Other
+Jordan,JO,JOR,EMDE,Other,Other
+Kazakhstan,KZ,KAZ,EMDE,EMDECB,ASIA
+Kenya,KE,KEN,EMDE,EMDECB,AFRICA
+Kiribati,KI,KIR,EMDE,Other,Other
+Korea (the Democratic People's Republic of),KP,PRK,Other,Other,Other
+Korea (the Republic of),KR,KOR,ADVE,ADVECB,ASIA
+Kuwait,KW,KWT,EMDE,Other,Other
+Kyrgyzstan,KG,KGZ,EMDE,EMDECB,ASIA
+Lao People's Democratic Republic (the),LA,LAO,EMDE,EMDECB,ASIA
+Latvia,LV,LVA,ADVE,ADVECB,EUROPE
+Lebanon,LB,LBN,EMDE,Other,Other
+Lesotho,LS,LSO,EMDE,Other,Other
+Liberia,LR,LBR,EMDE,Other,Other
+Libya,LY,LBY,EMDE,Other,Other
+Liechtenstein,LI,LIE,Other,Other,Other
+Lithuania,LT,LTU,ADVE,ADVECB,EUROPE
+Luxembourg,LU,LUX,ADVE,ADVECB,EUROPE
+Macao,MO,MAC,ADVE,Other,Other
+Madagascar,MG,MDG,EMDE,Other,Other
+Malawi,MW,MWI,EMDE,EMDECB,AFRICA
+Malaysia,MY,MYS,EMDE,EMDECB,ASIA
+Maldives,MV,MDV,EMDE,Other,Other
+Mali,ML,MLI,EMDE,Other,Other
+Malta,MT,MLT,ADVE,ADVECB,EUROPE
+Marshall Islands (the),MH,MHL,EMDE,Other,Other
+Martinique,MQ,MTQ,Other,Other,Other
+Mauritania,MR,MRT,EMDE,EMDECB,AFRICA
+Mauritius,MU,MUS,EMDE,EMDECB,AFRICA
+Mayotte,YT,MYT,Other,Other,Other
+Mexico,MX,MEX,EMDE,EMDECB,NORTHAMERICA
+Micronesia (Federated States of),FM,FSM,EMDE,Other,Other
+Moldova (the Republic of),MD,MDA,EMDE,EMDECB,EUROPE
+Monaco,MC,MCO,Other,Other,Other
+Mongolia,MN,MNG,EMDE,EMDECB,ASIA
+Montenegro,ME,MNE,EMDE,Other,Other
+Montserrat,MS,MSR,Other,Other,Other
+Morocco,MA,MAR,EMDE,Other,Other
+Mozambique,MZ,MOZ,EMDE,EMDECB,AFRICA
+Myanmar,MM,MMR,EMDE,Other,Other
+Namibia,NA,NAM,EMDE,Other,Other
+Nauru,NR,NRU,EMDE,Other,Other
+Nepal,NP,NPL,EMDE,EMDECB,ASIA
+Netherlands (the),NL,NLD,ADVE,ADVECB,EUROPE
+New Caledonia,NC,NCL,Other,Other,Other
+New Zealand,NZ,NZL,ADVE,ADVECB,OCEANIA
+Nicaragua,NI,NIC,EMDE,Other,Other
+Niger (the),NE,NER,EMDE,Other,Other
+Nigeria,NG,NGA,EMDE,EMDECB,AFRICA
+Niue,NU,NIU,Other,Other,Other
+Norfolk Island,NF,NFK,Other,Other,Other
+Northern Mariana Islands (the),MP,MNP,Other,Other,Other
+Norway,NO,NOR,ADVE,ADVECB,EUROPE
+Oman,OM,OMN,EMDE,Other,Other
+Pakistan,PK,PAK,EMDE,EMDECB,ASIA
+Palau,PW,PLW,EMDE,Other,Other
+"Palestine, State of",PS,PSE,Other,Other,Other
+Panama,PA,PAN,EMDE,Other,Other
+Papua New Guinea,PG,PNG,EMDE,Other,Other
+Paraguay,PY,PRY,EMDE,EMDECB,SOUTHAMERICA
+Peru,PE,PER,EMDE,EMDECB,SOUTHAMERICA
+Philippines (the),PH,PHL,EMDE,EMDECB,ASIA
+Pitcairn,PN,PCN,Other,Other,Other
+Poland,PL,POL,EMDE,EMDECB,EUROPE
+Portugal,PT,PRT,ADVE,ADVECB,EUROPE
+Puerto Rico,PR,PRI,ADVE,Other,Other
+Qatar,QA,QAT,EMDE,Other,Other
+Republic of North Macedonia,MK,MKD,EMDE,Other,Other
+Romania,RO,ROU,EMDE,EMDECB,EUROPE
+Russian Federation (the),RU,RUS,EMDE,EMDECB,EUROPE
+Rwanda,RW,RWA,EMDE,EMDECB,AFRICA
+Réunion,RE,REU,Other,Other,Other
+Saint Barthélemy,BL,BLM,Other,Other,Other
+"Saint Helena, Ascension and Tristan da Cunha",SH,SHN,Other,Other,Other
+Saint Kitts and Nevis,KN,KNA,EMDE,Other,Other
+Saint Lucia,LC,LCA,EMDE,Other,Other
+Saint Martin (French part),MF,MAF,Other,Other,Other
+Saint Pierre and Miquelon,PM,SPM,Other,Other,Other
+Saint Vincent and the Grenadines,VC,VCT,EMDE,Other,Other
+Samoa,WS,WSM,EMDE,Other,Other
+San Marino,SM,SMR,ADVE,Other,Other
+Sao Tome and Principe,ST,STP,EMDE,Other,Other
+Saudi Arabia,SA,SAU,EMDE,Other,Other
+Senegal,SN,SEN,EMDE,Other,Other
+Serbia,RS,SRB,EMDE,EMDECB,EUROPE
+Seychelles,SC,SYC,EMDE,Other,Other
+Sierra Leone,SL,SLE,EMDE,Other,Other
+Singapore,SG,SGP,ADVE,ADVECB,ASIA
+Sint Maarten (Dutch part),SX,SXM,Other,Other,Other
+Slovakia,SK,SVK,ADVE,ADVECB,EUROPE
+Slovenia,SI,SVN,ADVE,ADVECB,EUROPE
+Solomon Islands,SB,SLB,EMDE,Other,Other
+Somalia,SO,SOM,EMDE,Other,Other
+South Africa,ZA,ZAF,EMDE,EMDECB,AFRICA
+South Georgia and the South Sandwich Islands,GS,SGS,Other,Other,Other
+South Sudan,SS,SSD,EMDE,EMDECB,AFRICA
+Spain,ES,ESP,ADVE,ADVECB,EUROPE
+Sri Lanka,LK,LKA,EMDE,EMDECB,ASIA
+Sudan (the),SD,SDN,EMDE,Other,Other
+Suriname,SR,SUR,EMDE,Other,Other
+Svalbard and Jan Mayen,SJ,SJM,Other,Other,Other
+Sweden,SE,SWE,ADVE,ADVECB,EUROPE
+Switzerland,CH,CHE,ADVE,ADVECB,EUROPE
+Syrian Arab Republic,SY,SYR,EMDE,Other,Other
+Taiwan (Province of China),TW,TWN,ADVE,ADVECB,ASIA
+Tajikistan,TJ,TJK,EMDE,EMDECB,ASIA
+"Tanzania, United Republic of",TZ,TZA,EMDE,EMDECB,AFRICA
+Thailand,TH,THA,EMDE,EMDECB,ASIA
+Timor-Leste,TL,TLS,EMDE,Other,Other
+Togo,TG,TGO,EMDE,Other,Other
+Tokelau,TK,TKL,Other,Other,Other
+Tonga,TO,TON,EMDE,Other,Other
+Trinidad and Tobago,TT,TTO,EMDE,Other,Other
+Tunisia,TN,TUN,EMDE,EMDECB,AFRICA
+Turkey,TR,TUR,EMDE,EMDECB,ASIA
+Turkmenistan,TM,TKM,EMDE,Other,Other
+Turks and Caicos Islands (the),TC,TCA,Other,Other,Other
+Tuvalu,TV,TUV,EMDE,Other,Other
+Uganda,UG,UGA,EMDE,EMDECB,AFRICA
+Ukraine,UA,UKR,EMDE,EMDECB,EUROPE
+United Arab Emirates (the),AE,ARE,EMDE,EMDECB,ASIA
+United Kingdom of Great Britain and Northern Ireland (the),GB,GBR,ADVE,ADVECB,EUROPE
+United States Minor Outlying Islands (the),UM,UMI,Other,Other,Other
+United States of America (the),US,USA,ADVE,ADVECB,EUROPE
+Uruguay,UY,URY,EMDE,EMDECB,SOUTHAMERICA
+Uzbekistan,UZ,UZB,EMDE,EMDECB,ASIA
+Vanuatu,VU,VUT,EMDE,Other,Other
+Venezuela (Bolivarian Republic of),VE,VEN,EMDE,Other,Other
+Viet Nam,VN,VNM,EMDE,EMDECB,ASIA
+Virgin Islands (British),VG,VGB,Other,Other,Other
+Virgin Islands (U.S.),VI,VIR,Other,Other,Other
+Wallis and Futuna,WF,WLF,Other,Other,Other
+Western Sahara,EH,ESH,Other,Other,Other
+Yemen,YE,YEM,EMDE,Other,Other
+Zambia,ZM,ZMB,EMDE,EMDECB,AFRICA
+Zimbabwe,ZW,ZWE,EMDE,Other,Other
+Åland Islands,AX,ALA,Other,Other,Other
